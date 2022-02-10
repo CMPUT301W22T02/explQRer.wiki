@@ -21,7 +21,7 @@
 ## Prepared Questions:
 ### Issue: [#1](/link/)
 - Question? 
-      -(US 02.0X.01) As a player, I want to be able to comment on QR codes. Does that mean as a player your commenting on the gallery photos or are you 
+     - (US 02.0X.01) As a player, I want to be able to comment on QR codes. Does that mean as a player your commenting on the gallery photos or are you 
                       commenting on the QR after a scan?
 - Answer.
      - The comment should be right after a scan, so you scan a QR code, and then you're able to make a comment.
@@ -29,20 +29,20 @@
 ### Issue: [#2](/link/)
 - Question?
 
-      - Should the QR pinned on the map have photos of the QR or just the icon of a QR, and can you see the comments and users that have scanned the 
-        pinned QR?
+     - Should the QR pinned on the map have photos of the QR or just the icon of a QR, and can you see the comments and users that have scanned the 
+       pinned QR?
   
 - Answer.
-      - The QRs pinned on the map should not have photos of the QR just the icon of a QR. The QRs should not have comments and users that have scanned 
-        the QR.
+     - The QRs pinned on the map should not have photos of the QR just the icon of a QR. The QRs should not have comments and users that have scanned 
+       the QR.
 
 ### Issue: [#3](/link/)
 - Question?
 
-      - (US 05.0X.01) As a player, I want to search for nearby QR codes by using geolocation. Does that mean to search by the location of the player or a 
-                      search field to write a location?
+     - (US 05.0X.01) As a player, I want to search for nearby QR codes by using geolocation. Does that mean to search by the location of the player or a 
+                     search field to write a location?
 - Answer.
-      - There should be a search field so the player can search a location and see the QRs pinned in the area.
+     - There should be a search field so the player can search a location and see the QRs pinned in the area.
 
 ### Issue: [#4](/link/)
 - Question?
@@ -55,11 +55,11 @@
 
 ### Issue: [#5](/link/)
 - Question?
-      - (US 02.0X.01) As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location 
+     - (US 02.0X.01) As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location 
                       or object. Are there two separate geolocation options, one after scanning the QR and one after taking a photo, or is it just one 
                       after scanning the QR?
 - Answer.
-      - There is just one time where you accept or deny geolocation recording and that is right after scanning the QR code
+     - There is just one time where you accept or deny geolocation recording and that is right after scanning the QR code
 
 ### Issue: [#6](/link/)
 - Question?
