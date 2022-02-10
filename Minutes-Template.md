@@ -20,7 +20,7 @@
 
 ## Prepared Questions:
 ### Issue: [#1](/link/)
-- Question?
+- Question? 
 
       -  (US 02.0X.01) As a player, I want to be able to comment on QR codes. Does that mean as a player your commenting on the gallery photos or are you 
                       commenting on the QR after a scan?
@@ -29,6 +29,7 @@
 
 ### Issue: [#2](/link/)
 - Question?
+
       - Should the QR pinned on the map have photos of the QR or just the icon of a QR, and can you see the comments and users that have scanned the 
         pinned QR?
   
@@ -38,6 +39,7 @@
 
 ### Issue: [#3](/link/)
 - Question?
+
       - (US 05.0X.01) As a player, I want to search for nearby QR codes by using geolocation. Does that mean to search by the location of the player or a 
                       search field to write a location?
 - Answer.
