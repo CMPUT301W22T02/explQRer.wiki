@@ -21,7 +21,7 @@
 ## Prepared Questions:
 ### Issue: [#1](/link/)
 - Question?
-      - (US 02.0X.01) As a player, I want to be able to comment on QR codes. Does that mean as a player your commenting on the gallery photos or are you 
+      -(US 02.0X.01) As a player, I want to be able to comment on QR codes. Does that mean as a player your commenting on the gallery photos or are you 
                       commenting on the QR after a scan?
 - Answer.
      - The comment should be right after a scan, so you scan a QR code, and then you're able to make a comment.
