@@ -37,16 +37,20 @@
 
 ### Issue: [#3](/link/)
 - Question?
+
       - (US 05.0X.01) As a player, I want to search for nearby QR codes by using geolocation. Does that mean to search by the location of the player or a 
                       search field to write a location?
 - Answer.
+
       - There should be a search field so the player can search a location and see the QRs pinned in the area.
 
 ### Issue: [#4](/link/)
 - Question?
+
      - (US 09.0X.01) As an owner, I want to be able to delete players. Who is the owner? Is it the player is deleting players that are commenting 
                      on their photos?
 - Answer.
+
      - The owner is the client, they have an admin account that can access other player accounts and delete them.
 
 ### Issue: [#5](/link/)
