@@ -1,1 +1,9 @@
-p
+!https://github.com/CMPUT301W22T02/explQRer/blob/main/doc/UI%20mockups/1st%20Draft/player%20page%20(mockup).png(player profile page)!
+
+!https://github.com/CMPUT301W22T02/explQRer/blob/main/doc/UI%20mockups/1st%20Draft/map%20page(mockup).png(map page)!
+
+!https://github.com/CMPUT301W22T02/explQRer/blob/main/doc/UI%20mockups/1st%20Draft/main%20page%20v1%20(mockup).png(scanning page with flat bar)!
+
+!https://github.com/CMPUT301W22T02/explQRer/blob/main/doc/UI%20mockups/1st%20Draft/main%20page%20(mock%20up).png(scanning page)!
+
+!https://github.com/CMPUT301W22T02/explQRer/blob/main/doc/UI%20mockups/1st%20Draft/leaderboard%20(mockup).png(leaderboard)!
