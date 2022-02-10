@@ -37,11 +37,9 @@
 
 ### Issue: [#3](/link/)
 - Question?
-
       - (US 05.0X.01) As a player, I want to search for nearby QR codes by using geolocation. Does that mean to search by the location of the player or a 
                       search field to write a location?
 - Answer.
-
       - There should be a search field so the player can search a location and see the QRs pinned in the area.
 
 ### Issue: [#4](/link/)
