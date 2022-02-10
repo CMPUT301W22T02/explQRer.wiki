@@ -24,7 +24,7 @@
       - (US 02.0X.01) As a player, I want to be able to comment on QR codes. Does that mean as a player your commenting on the gallery photos or are you 
                       commenting on the QR after a scan?
 - Answer.
-     -The comment should be right after a scan, so you scan a QR code, and then you're able to make a comment.
+     - The comment should be right after a scan, so you scan a QR code, and then you're able to make a comment.
 
 ### Issue: [#2](/link/)
 - Question?
@@ -40,7 +40,7 @@
       - (US 05.0X.01) As a player, I want to search for nearby QR codes by using geolocation. Does that mean to search by the location of the player or a 
                       search field to write a location?
 - Answer.
-      -There should be a search field so the player can search a location and see the QRs pinned in the area.
+      - There should be a search field so the player can search a location and see the QRs pinned in the area.
 
 ### Issue: [#4](/link/)
 - Question?
