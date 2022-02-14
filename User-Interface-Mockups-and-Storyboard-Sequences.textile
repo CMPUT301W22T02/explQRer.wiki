@@ -6,4 +6,6 @@
 
 !https://github.com/CMPUT301W22T02/explQRer/blob/main/doc/UI%20mockups/1st%20Draft/main%20page%20(mock%20up).png(scanning page)!
 
-!https://github.com/CMPUT301W22T02/explQRer/blob/main/doc/UI%20mockups/1st%20Draft/leaderboard%20(mockup).png(leaderboard)!
+!https://github.com/CMPUT301W22T02/explQRer/blob/main/doc/UI%20mockups/1st%20Draft/leaderboard%20(mockup).png(leaderboard)
+![Storyboard](https://user-images.githubusercontent.com/77301385/153946085-41c68359-0253-4b83-8306-96f0740db940.png)
+!
