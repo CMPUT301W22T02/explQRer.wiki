@@ -14,4 +14,5 @@ Welcome to the explQRer wiki!
 
 # Meeting Minutes
 [Minutes 09 02 22](https://github.com/CMPUT301W22T02/explQRer/wiki/Minutes-09-02-22)
+
 [Minutes 09 14 22](https://github.com/CMPUT301W22T02/explQRer/wiki/Minutes-09-14-22)
