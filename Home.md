@@ -19,3 +19,6 @@ Welcome to the explQRer wiki!
 # Project Milestones
 * Part 1
   * [Team](https://github.com/CMPUT301W22T02/explQRer/blob/main/doc/team.txt)
+* Part 2
+  * [Backlog](https://github.com/CMPUT301W22T02/explQRer/projects/1)
+  * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T02/explQRer/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
