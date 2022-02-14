@@ -22,3 +22,4 @@ Welcome to the explQRer wiki!
 * Part 2
   * [Backlog](https://github.com/CMPUT301W22T02/explQRer/projects/1)
   * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T02/explQRer/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+  * [CRC Cards](https://github.com/CMPUT301W22T02/explQRer/wiki/CRC-Cards)
