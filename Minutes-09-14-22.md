@@ -21,7 +21,7 @@
 
 
 
-General:
+## General:
 - Nearly everything is ready for submission today.
 - Answers to questions to be noted under specific user stories on the project board.
 - Wednesday regular meetings during the lab to be used for team coordination, Discord to be used between meetings for communication.
