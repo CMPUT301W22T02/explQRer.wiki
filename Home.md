@@ -11,3 +11,5 @@ Welcome to the explQRer wiki!
 |Mahmoud Asadie|asadie|
 |Shreyank Hebbar|shebbar|
 |Falak Sethi|fsethi|
+
+# Meeting Minutes
