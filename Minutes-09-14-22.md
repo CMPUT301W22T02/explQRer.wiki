@@ -12,16 +12,17 @@
 
 
 ## Takeaways
+- Mac to send storyboarding material to Mason soon.
+- Mason to assemble and post storyboard to the wiki before the deadline.
 - Hrid to divide up tasks for each team member by Wednesday meeting.
-
 - Everyone to prepare questions for the Wednesday meeting.
-- A
+
 
 
 
 
 General:
 - Nearly everything is ready for submission today.
-- Mac to send storyboarding material to Mason soon.
-- Mason to assemble and post storyboard to the wiki before the deadline.
+- Answers to questions to be noted under specific user stories on the project board.
+- Wednesday regular meetings during the lab to be used for team coordination, Discord to be used between meetings for communication.
 - Really great work from the whole team.
