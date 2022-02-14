@@ -1,16 +1,16 @@
-Class: Player
+--Class: Player
 
 Collaborator: Player Profile, Code, Map, Leaderboard, Comment, Scanner
 
 Responsibility: Interact with the app; i.e. scan codes, generate data (photos, comments), view data via Player Profiles, Leaderboard, etc. 
---
 
-Class: Owner
+
+--Class: Owner
 
 Collaborator: Player Profile, Code
 
 Responsibility: Host app and data. Delete Codes and Player Profiles.
---
+
 
 Class: Code
 
