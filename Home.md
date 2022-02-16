@@ -16,6 +16,9 @@ Welcome to the explQRer wiki!
 * [Minutes 09 02 22](https://github.com/CMPUT301W22T02/explQRer/wiki/Minutes-09-02-22)
 * [Minutes 09 14 22](https://github.com/CMPUT301W22T02/explQRer/wiki/Minutes-09-14-22)
 
+|------|------|
+Coding conventions followed: https://google.github.io/styleguide/javaguide.html
+
 # Project Milestones
 * Part 1
   * [Team](https://github.com/CMPUT301W22T02/explQRer/blob/main/doc/team.txt)
