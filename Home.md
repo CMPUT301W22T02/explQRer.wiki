@@ -16,8 +16,6 @@ Welcome to the explQRer wiki!
 * [Minutes 09 02 22](https://github.com/CMPUT301W22T02/explQRer/wiki/Minutes-09-02-22)
 * [Minutes 09 14 22](https://github.com/CMPUT301W22T02/explQRer/wiki/Minutes-09-14-22)
 
-|------|------|
-Coding conventions followed: https://google.github.io/styleguide/javaguide.html
 
 # Project Milestones
 * Part 1
@@ -26,3 +24,6 @@ Coding conventions followed: https://google.github.io/styleguide/javaguide.html
   * [Backlog](https://github.com/CMPUT301W22T02/explQRer/projects/1)
   * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T02/explQRer/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
   * [CRC Cards](https://github.com/CMPUT301W22T02/explQRer/wiki/CRC-Cards)
+
+# Misc
+Coding conventions followed: https://google.github.io/styleguide/javaguide.html
