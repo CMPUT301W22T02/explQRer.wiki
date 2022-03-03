@@ -13,8 +13,9 @@ Welcome to the explQRer wiki!
 |Falak Sethi|fsethi|
 
 # Meeting Minutes
-* [Minutes 09 02 22](https://github.com/CMPUT301W22T02/explQRer/wiki/Minutes-09-02-22)
-* [Minutes 09 14 22](https://github.com/CMPUT301W22T02/explQRer/wiki/Minutes-09-14-22)
+* [Minutes February,9, 2022](https://github.com/CMPUT301W22T02/explQRer/wiki/Minutes-09-02-22)
+* [Minutes February,14, 2022](https://github.com/CMPUT301W22T02/explQRer/wiki/Minutes-09-14-22)
+* [Minutes March,2, 2022](https://github.com/CMPUT301W22T02/explQRer/wiki/Minutes-March,-02,-2022)
 
 
 # Project Milestones
