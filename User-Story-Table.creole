@@ -1,8 +1,8 @@
 
-| User Story | Assigned to | ccid |
-|6.01.01| Rayna | xuemeng2 |
-||||
-||||
-||||
-||||
-||||
+| User Story | Assigned to |
+|6.01.01| Rayna |
+|4.02.01|Mason|
+|||
+|||
+|||
+|||
