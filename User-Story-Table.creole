@@ -2,7 +2,7 @@
 | User Story | Assigned to |
 |6.01.01| Rayna |
 |4.02.01|Mason|
-|||
+|1.01.01|Mason|
 |||
 |||
 |||
