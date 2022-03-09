@@ -12,13 +12,16 @@
 ## Takeaways
   - Shreyank and Mahmoud are working on the profile page for the page and are breaking the profile into smaller tasks 
   - Rayna, Hrid, and Falak are working on the scanning page and are dividing the page into smaller tasks
-  - Edited main page to this new version:
+  - Edited main page to this new version, button is not a circle its a rectangle button when pressed goes to QR page of the user 
+    profile:
 
+![edited main page](https://github.com/CMPUT301W22T02/explQRer/blob/main/doc/mockup%20adjustments/edited%20main%20page.png)
 
 
   - Edited user profile page settings icon to this new version: 
  
  
+![edited profile setting](https://github.com/CMPUT301W22T02/explQRer/blob/main/doc/mockup%20adjustments/user%20profile%20adjust%20the%20settings%20button.png)
 
 
 
