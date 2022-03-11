@@ -4,7 +4,7 @@
 
 ### Attendance
 - [x] Falak
-- [] Hrid
+- [ ] Hrid
 - [x] Mahmoud
 - [x] Rayna
 - [x] Shreynak
