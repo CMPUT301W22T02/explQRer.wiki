@@ -72,15 +72,7 @@ As a player, I want an estimate of my ranking for a total sum of scores of QR co
 
 
 
-
-
-
-
 Owner
-
-US 09.0X.01 
-
-As an owner, I don’t want to store big images online.
 
 US 09.0X.01 
 
